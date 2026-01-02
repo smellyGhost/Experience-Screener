@@ -1,0 +1,5 @@
+{
+  "name": "体验巡检（特征管理）",
+  "description": "A platform to monitor user interactions, identify experience issues, and facilitate their resolution using a modern, intuitive interface. Inspired by the visual aesthetics of Uber and Arc Browser.",
+  "requestFramePermissions": []
+}
